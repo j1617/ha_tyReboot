@@ -1,0 +1,12 @@
+{
+    "domain": "ha_tyReboot",
+    "name": "ha_tyReboot",
+    "documentation": "http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=JfbvNViRK2r88lwc3N4otkxCjRBVNt1k&authKey=lvDweq0fbgfNRyv9NzK7BpgoDpyE6zjXKDHPo5h%2F1%2Fkd8Ya%2FzGQw8vHQNSkAESkY&noverify=0&group_code=754364399",
+    "dependencies": [],
+    "codeowners": [],
+    "requirements": [],
+    "version": "1.0.0",
+    "config_flow": true,
+    "translations": []
+}
+  
